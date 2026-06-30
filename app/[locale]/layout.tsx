@@ -1,37 +1,37 @@
-import type { Metadata, Viewport } from "next"
-import { Inter } from "next/font/google"
-import { notFound } from "next/navigation"
-import { NextIntlClientProvider, hasLocale } from "next-intl"
-import { getTranslations, setRequestLocale } from "next-intl/server"
-import { Analytics } from "@vercel/analytics/next"
-import { routing } from "@/i18n/routing"
-import { StructuredData } from "@/components/structured-data"
-import "../globals.css"
+import type { Metadata, Viewport } from "next";
+import { Inter } from "next/font/google";
+import { notFound } from "next/navigation";
+import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Analytics } from "@vercel/analytics/next";
+import { routing } from "@/i18n/routing";
+import { StructuredData } from "@/components/structured-data";
+import "../globals.css";
 
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin", "latin-ext", "cyrillic"],
   display: "swap",
-})
+});
 
-const SITE_URL = "https://legaoffice.pl"
+const SITE_URL = "https://legaoffice.pl";
 
 export const viewport: Viewport = {
   themeColor: "#00154a",
   colorScheme: "dark",
-}
+};
 
 export function generateStaticParams() {
-  return routing.locales.map((locale) => ({ locale }))
+  return routing.locales.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ locale: string }>
+  params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params
-  const t = await getTranslations({ locale, namespace: "meta" })
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
 
   return {
     metadataBase: new URL(SITE_URL),
@@ -63,8 +63,11 @@ export async function generateMetadata({
       title: t("ogTitle"),
       description: t("ogDescription"),
       locale: locale === "uk" ? "uk_UA" : "pl_PL",
-      url: locale === routing.defaultLocale ? SITE_URL : `${SITE_URL}/${locale}`,
-      images: [{ url: "/owner-hero.png", width: 1200, height: 630, alt: "LegaOffice" }],
+      url:
+        locale === routing.defaultLocale ? SITE_URL : `${SITE_URL}/${locale}`,
+      images: [
+        { url: "/owner-hero.png", width: 1200, height: 630, alt: "LegaOffice" },
+      ],
     },
     twitter: {
       card: "summary_large_image",
@@ -72,21 +75,24 @@ export async function generateMetadata({
       description: t("ogDescription"),
       images: ["/owner-hero.png"],
     },
-  }
+    icons: {
+      icon: "/favicon.svg",
+    },
+  };
 }
 
 export default async function LocaleLayout({
   children,
   params,
 }: {
-  children: React.ReactNode
-  params: Promise<{ locale: string }>
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
 }) {
-  const { locale } = await params
+  const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) {
-    notFound()
+    notFound();
   }
-  setRequestLocale(locale)
+  setRequestLocale(locale);
 
   return (
     <html lang={locale} className={`${inter.variable} dark`}>
@@ -98,5 +104,5 @@ export default async function LocaleLayout({
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
-  )
+  );
 }
