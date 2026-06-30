@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "title": "LegaOffice — Twój spokój w dokumentach | Legalizacja pobytu w Polsce",
+    "description": "Profesjonalne wsparcie w sprawach karty pobytu, dokumentów, rejestracji pojazdów, wymiany prawa jazdy, urzędów, banków oraz ZUS. Obsługa w języku ukraińskim i polskim.",
+    "ogTitle": "LegaOffice — Twój spokój w dokumentach",
+    "ogDescription": "Profesjonalna pomoc cudzoziemcom w legalizacji pobytu oraz załatwianiu spraw urzędowych w Polsce."
+  },
+  "nav": {
+    "home": "Strona główna",
+    "services": "Usługi",
+    "about": "O nas",
+    "reviews": "Opinie",
+    "faq": "FAQ",
+    "contacts": "Kontakt",
+    "consultation": "Konsultacja"
+  },
+  "hero": {
+    "badge": "Legalizacja pobytu w Polsce",
+    "slogan": "Twój spokój w dokumentach",
+    "subheading": "Profesjonalne wsparcie w sprawach karty pobytu, dokumentów urzędowych, rejestracji pojazdów, urzędów, banków oraz procedur administracyjnych.",
+    "ctaPrimary": "Umów konsultację",
+    "ctaTelegram": "Telegram",
+    "trust1": "Oficjalne wsparcie",
+    "trust2": "Język ukraiński i polski",
+    "trust3": "Pomoc od A do Z",
+    "trust4": "Szybki kontakt",
+    "imageAlt": "Właścicielka LegaOffice przy biurku"
+  },
+  "about": {
+    "title": "Dlaczego klienci wybierają LegaOffice",
+    "lead": "LegaOffice to zespół, który od wielu lat pomaga cudzoziemcom czuć się pewnie w Polsce. Towarzyszymy Ci na każdym etapie — od pierwszego wniosku po gotowy dokument, biorąc na siebie skomplikowaną biurokrację.",
+    "card1Title": "Indywidualne podejście",
+    "card1Text": "Analizujemy właśnie Twoją sytuację i dobieramy optymalne rozwiązanie bez szablonów.",
+    "card2Title": "Oficjalne wsparcie",
+    "card2Text": "Działamy przejrzyście i zgodnie z wymogami polskich urzędów.",
+    "card3Title": "Szybki kontakt",
+    "card3Text": "Odpowiadamy sprawnie i pozostajemy w kontakcie przez cały proces.",
+    "card4Title": "Pomoc na każdym etapie",
+    "card4Text": "Prowadzimy sprawę do końca — od złożenia dokumentów po wynik."
+  },
+  "stats": {
+    "title": "Liczby, które mówią za nas",
+    "stat1Value": "8+",
+    "stat1Label": "lat doświadczenia",
+    "stat2Value": "2500+",
+    "stat2Label": "rozwiązanych spraw",
+    "stat3Value": "98%",
+    "stat3Label": "pozytywnych decyzji",
+    "stat4Value": "2",
+    "stat4Label": "języki obsługi"
+  },
+  "services": {
+    "title": "Nasze usługi",
+    "subtitle": "Pełen zakres wsparcia do życia i pracy w Polsce",
+    "cta": "Dowiedz się więcej",
+    "items": {
+      "residence": {
+        "title": "Karta pobytu",
+        "text": "Uzyskanie zezwolenia na pobyt czasowy i stały."
+      },
+      "work": {
+        "title": "Pozwolenie na pracę",
+        "text": "Przygotowanie i złożenie dokumentów do legalnego zatrudnienia."
+      },
+      "pesel": {
+        "title": "PESEL i Profil Zaufany",
+        "text": "Uzyskanie numeru PESEL i konfiguracja profilu zaufanego."
+      },
+      "vehicle": {
+        "title": "Rejestracja pojazdu",
+        "text": "Rejestracja samochodu na terenie Polski."
+      },
+      "license": {
+        "title": "Wymiana prawa jazdy",
+        "text": "Wymiana zagranicznego prawa jazdy na polskie."
+      },
+      "office": {
+        "title": "Pomoc w urzędach",
+        "text": "Wsparcie i reprezentacja w urzędach państwowych."
+      },
+      "translation": {
+        "title": "Tłumaczenie dokumentów",
+        "text": "Tłumaczenia przysięgłe i zwykłe dokumentów urzędowych."
+      },
+      "letters": {
+        "title": "Pisma i wnioski urzędowe",
+        "text": "Sporządzanie pism, wniosków i odpowiedzi do urzędów."
+      },
+      "jdg": {
+        "title": "Rejestracja JDG",
+        "text": "Założenie jednoosobowej działalności gospodarczej."
+      },
+      "family": {
+        "title": "Łączenie rodzin",
+        "text": "Dokumenty do sprowadzenia i legalizacji rodziny."
+      },
+      "bank": {
+        "title": "Pomoc z bankami",
+        "text": "Otwarcie konta i wsparcie w sprawach bankowych."
+      },
+      "zus": {
+        "title": "Pomoc z ZUS",
+        "text": "Rejestracja i konsultacje w zakresie ubezpieczeń społecznych."
+      }
+    }
+  },
+  "process": {
+    "title": "Jak pracujemy",
+    "subtitle": "Cztery proste kroki do Twojego spokoju",
+    "step1Title": "Kontakt",
+    "step1Text": "Zostawiasz zgłoszenie — kontaktujemy się i wysłuchujemy Twojej sytuacji.",
+    "step2Title": "Analiza sytuacji",
+    "step2Text": "Analizujemy dokumenty i ustalamy najlepszą drogę rozwiązania.",
+    "step3Title": "Przygotowanie dokumentów",
+    "step3Text": "Przygotowujemy pełen pakiet i składamy go w odpowiednich urzędach.",
+    "step4Title": "Wsparcie do rezultatu",
+    "step4Text": "Prowadzimy sprawę aż do uzyskania gotowego dokumentu."
+  },
+  "advantages": {
+    "title": "Nasze atuty",
+    "subtitle": "To, co czyni współpracę z nami niezawodną",
+    "item1Title": "Doświadczenie",
+    "item1Text": "Lata praktyki w sprawach legalizacji i biurokracji.",
+    "item2Title": "Przejrzystość",
+    "item2Text": "Jasne warunki bez ukrytych opłat.",
+    "item3Title": "Niezawodność",
+    "item3Text": "Dotrzymujemy zobowiązań i terminów.",
+    "item4Title": "Wsparcie",
+    "item4Text": "Zawsze w kontakcie i gotowi odpowiedzieć na pytania.",
+    "item5Title": "Szybkość",
+    "item5Text": "Reagujemy sprawnie i nie przeciągamy procesów.",
+    "item6Title": "Pomoc językowa",
+    "item6Text": "Rozmawiamy w języku ukraińskim i polskim."
+  },
+  "reviews": {
+    "title": "Opinie klientów",
+    "subtitle": "Zaufały nam tysiące osób",
+    "prev": "Poprzednia",
+    "next": "Następna",
+    "items": {
+      "1": {
+        "name": "Olena K.",
+        "city": "Warszawa",
+        "text": "Pomogli załatwić kartę pobytu szybko i bez zbędnego stresu. Wszystko wyjaśnili zrozumiałym językiem. Bardzo dziękuję!"
+      },
+      "2": {
+        "name": "Andrij M.",
+        "city": "Kraków",
+        "text": "Zarejestrowali auto i wymienili prawo jazdy za mnie. Profesjonalne podejście i pełne wsparcie."
+      },
+      "3": {
+        "name": "Maria S.",
+        "city": "Wrocław",
+        "text": "Założyłam JDG z pomocą LegaOffice. Wszystko jasno, przejrzyście i ze stałym wsparciem."
+      },
+      "4": {
+        "name": "Dmytro P.",
+        "city": "Gdańsk",
+        "text": "Pomogli z PESEL, bankiem i ZUS. Zaoszczędziłem mnóstwo czasu i nerwów. Polecam!"
+      }
+    }
+  },
+  "faq": {
+    "title": "Najczęstsze pytania",
+    "subtitle": "Odpowiedzi na najczęstsze pytania",
+    "items": {
+      "1": {
+        "q": "Ile czasu zajmuje uzyskanie karty pobytu?",
+        "a": "Termin zależy od województwa i Twojej sytuacji. Oceniamy go indywidualnie podczas konsultacji i towarzyszymy Ci aż do decyzji."
+      },
+      "2": {
+        "q": "W jakich językach świadczycie usługi?",
+        "a": "Konsultujemy i prowadzimy dokumentację w języku ukraińskim i polskim, abyś czuł się komfortowo na każdym etapie."
+      },
+      "3": {
+        "q": "Czy można uzyskać konsultację online?",
+        "a": "Tak, działamy zarówno offline, jak i online — przez Telegram, WhatsApp, telefon lub wideorozmowę."
+      },
+      "4": {
+        "q": "Jakie dokumenty są potrzebne na start?",
+        "a": "Lista zależy od usługi. Po pierwszym kontakcie przekażemy Ci dokładny wykaz wymaganych dokumentów."
+      },
+      "5": {
+        "q": "Ile kosztują wasze usługi?",
+        "a": "Koszt zależy od złożoności sprawy. Zawsze podajemy przejrzystą cenę przed rozpoczęciem pracy, bez ukrytych opłat."
+      }
+    }
+  },
+  "ctaBanner": {
+    "title": "Potrzebujesz pomocy z dokumentami w Polsce?",
+    "text": "Zostaw zgłoszenie i otrzymaj profesjonalną konsultację już dziś.",
+    "button": "Umów konsultację"
+  },
+  "contact": {
+    "title": "Skontaktuj się z nami",
+    "subtitle": "Jesteśmy gotowi pomóc Ci już teraz",
+    "phoneLabel": "Telefon",
+    "telegramLabel": "Telegram",
+    "whatsappLabel": "WhatsApp",
+    "emailLabel": "Email",
+    "officeLabel": "Biuro",
+    "officeValue": "Lubin, Polska",
+    "officeHours": "Pon–Pt: 9:00 – 18:00",
+    "formTitle": "Zostaw zgłoszenie",
+    "nameLabel": "Imię",
+    "namePlaceholder": "Twoje imię",
+    "phonePlaceholder": "+48 ___ ___ ___",
+    "serviceLabel": "Usługa",
+    "servicePlaceholder": "Wybierz usługę",
+    "messageLabel": "Wiadomość",
+    "messagePlaceholder": "Krótko opisz swoją sytuację",
+    "submit": "Wyślij zgłoszenie",
+    "success": "Dziękujemy! Skontaktujemy się z Tobą wkrótce.",
+    "sending": "Wysyłanie..."
+  },
+  "footer": {
+    "description": "LegaOffice — profesjonalne wsparcie cudzoziemców w legalizacji pobytu i załatwianiu dokumentów w Polsce.",
+    "quickLinks": "Nawigacja",
+    "servicesTitle": "Usługi",
+    "contactsTitle": "Kontakt",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "slogan": "Twój spokój w dokumentach"
+  }
+}
