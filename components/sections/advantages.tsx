@@ -1,3 +1,5 @@
+"use client"
+
 import { useTranslations } from "next-intl"
 import { Award, Eye, ShieldCheck, Headphones, Zap, Globe } from "lucide-react"
 import { Reveal } from "@/components/reveal"

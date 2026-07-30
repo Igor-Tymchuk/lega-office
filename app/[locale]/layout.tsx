@@ -1,10 +1,15 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import { notFound } from "next/navigation";
-import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { hasLocale } from "next-intl";
+import {
+  getMessages,
+  getTranslations,
+  setRequestLocale,
+} from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
 import { routing } from "@/i18n/routing";
+import { LocaleProvider } from "@/components/locale-provider";
 import { StructuredData } from "@/components/structured-data";
 import "../globals.css";
 
@@ -93,14 +98,15 @@ export default async function LocaleLayout({
     notFound();
   }
   setRequestLocale(locale);
+  const messages = await getMessages();
 
   return (
     <html lang={locale} className={`${inter.variable} dark`}>
       <body className="font-sans antialiased bg-background text-foreground">
-        <NextIntlClientProvider>
+        <LocaleProvider initialLocale={locale} initialMessages={messages}>
           {children}
           <StructuredData />
-        </NextIntlClientProvider>
+        </LocaleProvider>
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>

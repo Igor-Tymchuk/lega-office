@@ -1,8 +1,6 @@
 "use client"
 
-import { useLocale } from "next-intl"
-import { useTransition } from "react"
-import { usePathname, useRouter } from "@/i18n/navigation"
+import { useLocaleSwitcher } from "@/components/locale-provider"
 import { routing } from "@/i18n/routing"
 import { cn } from "@/lib/utils"
 
@@ -12,17 +10,7 @@ const LABELS: Record<string, string> = {
 }
 
 export function LanguageSwitcher({ className }: { className?: string }) {
-  const locale = useLocale()
-  const router = useRouter()
-  const pathname = usePathname()
-  const [isPending, startTransition] = useTransition()
-
-  function switchTo(next: string) {
-    if (next === locale) return
-    startTransition(() => {
-      router.replace(pathname, { locale: next })
-    })
-  }
+  const { locale, isPending, setLocale } = useLocaleSwitcher()
 
   return (
     <div
@@ -37,7 +25,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
         <button
           key={loc}
           type="button"
-          onClick={() => switchTo(loc)}
+          onClick={() => setLocale(loc)}
           disabled={isPending}
           aria-pressed={loc === locale}
           className={cn(

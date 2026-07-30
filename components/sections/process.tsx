@@ -1,3 +1,5 @@
+"use client"
+
 import { useTranslations } from "next-intl"
 import { PhoneCall, Search, FileCheck2, CheckCircle2 } from "lucide-react"
 import { Reveal } from "@/components/reveal"
