@@ -12,6 +12,7 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import { Reveal } from "@/components/reveal";
+import { ContactEmail, CONTACT_EMAIL_HREF } from "@/components/contact-email";
 
 import {
   Select,
@@ -68,8 +69,8 @@ export function Contact() {
     {
       icon: Mail,
       label: t("emailLabel"),
-      value: "oleksandra.tymchuk.legaoffice@gmail.com",
-      href: "mailto:oleksandra.tymchuk.legaoffice@gmail.com",
+      value: <ContactEmail />,
+      href: CONTACT_EMAIL_HREF,
     },
   ];
 
@@ -152,7 +153,7 @@ export function Contact() {
                       {c.label}
                     </span>
 
-                    <span className="block text-xs text-brand-text break-all">
+                    <span className="mt-0.5 block text-sm leading-snug text-brand-text">
                       {c.value}
                     </span>
                   </div>

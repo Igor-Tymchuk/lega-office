@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { MessageCircle, Mail, Phone } from "lucide-react";
+import { ContactEmail, CONTACT_EMAIL_HREF } from "@/components/contact-email";
 
 const NAV = [
   { key: "home", href: "#hero" },
@@ -61,7 +62,7 @@ export function SiteFooter() {
                 <MessageCircle className="h-5 w-5" />
               </a>
               <a
-                href="mailto:oleksandra.tymchuk.legaoffice@gmail.com"
+                href={CONTACT_EMAIL_HREF}
                 aria-label="Email"
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-border text-brand-gold transition-colors hover:bg-brand-hover"
               >
@@ -128,10 +129,10 @@ export function SiteFooter() {
               </li>
               <li>
                 <a
-                  href="mailto:oleksandra.tymchuk.legaoffice@gmail.com"
-                  className="transition-colors hover:text-brand-gold"
+                  href={CONTACT_EMAIL_HREF}
+                  className="inline-block max-w-full leading-snug transition-colors hover:text-brand-gold"
                 >
-                  oleksandra.tymchuk.legaoffice@gmail.com
+                  <ContactEmail />
                 </a>
               </li>
               <li>Lubin, Polska</li>
